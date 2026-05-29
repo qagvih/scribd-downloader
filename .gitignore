@@ -1,0 +1,50 @@
+# ── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual Environment ───────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+
+# ── Output files (không đẩy PDF/ảnh đã tải) ──────────
+output/
+data/history.db
+
+# ── Playwright browsers (quá nặng ~300MB) ────────────
+.playwright/
+playwright-browsers/
+
+# ── Build artifacts ───────────────────────────────────
+dist/
+build/
+*.spec
+*.egg-info/
+
+# ── IDE ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS files ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Environment variables ────────────────────────────
+.env
+.env.local
+
+# ── Logs ─────────────────────────────────────────────
+*.log
+logs/
+
+# ── Temp files ───────────────────────────────────────
+*.tmp
+_screenshots_temp/

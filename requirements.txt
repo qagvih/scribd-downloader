@@ -1,0 +1,14 @@
+# ── Automation & Scraping ────────────────────────────────────────────
+playwright>=1.44.0          # Browser automation (Chromium/Firefox/WebKit)
+httpx>=0.27.0               # Async HTTP client cho download ảnh
+beautifulsoup4>=4.12.0      # HTML parsing
+lxml>=5.2.0                 # HTML parser nhanh cho BeautifulSoup
+
+# ── Image & PDF Processing ───────────────────────────────────────────
+Pillow>=10.3.0              # Image processing & PDF generation
+
+# ── Anti-bot ─────────────────────────────────────────────────────────
+fake-useragent>=1.5.0       # Random User-Agent
+
+# ── Logging & CLI ────────────────────────────────────────────────────
+rich>=13.7.0                # Beautiful terminal output & progress bars
